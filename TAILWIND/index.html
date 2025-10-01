@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Profile - Tailwind</title>
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- Header/Navbar -->
+  <nav class="bg-white shadow-sm">
+    <div class="container mx-auto px-4 py-3">
+      <a href="#" class="text-pink-600 font-bold text-lg">MyInstagram</a>
+    </div>
+  </nav>
+
+  <!-- Profile Section -->
+  <div class="container mx-auto px-4 my-6">
+    <div class="flex flex-col sm:flex-row items-center sm:items-start gap-4">
+      <!-- Foto Profil -->
+      <div class="flex-shrink-0">
+        <img src="assets/img/ava.jpg" alt="Profile Photo" 
+             class="w-24 h-24 sm:w-28 sm:h-28 rounded-full border object-cover">
+      </div>
+
+      <!-- Bio -->
+      <div class="flex-1">
+        <h3 class="text-xl font-semibold mb-1">meydinafriska</h3>
+        <p class="text-gray-600 mb-3">Universitas Muhammadiyah Kalimantan Timur</p>
+        <p class="text-gray-600 mb-3">Teknik Informatika' 24</p>
+        
+        <!-- Tombol Interaksi -->
+        <div class="flex flex-col sm:flex-row gap-2">
+          <button class="bg-pink-600 text-white px-4 py-2 rounded-md order-2 sm:order-1">Follow</button>
+          <button class="border border-gray-400 px-4 py-2 rounded-md order-1 sm:order-2">Edit Profile</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feed Section -->
+  <div class="container mx-auto px-4 my-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
+      <!-- 12 Foto -->
+      <img src="assets/img/1.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/2.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/3.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/4.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/5.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/6.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/7.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/8.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/9.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/10.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/11.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+      <img src="assets/img/12.jpg" class="w-full h-48 object-cover rounded" alt="Feed Photo">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-white py-4 mt-6 shadow-inner">
+    <div class="container mx-auto px-4 text-center text-gray-500">
+      <small>&copy; 2025 MyInstagram</small>
+    </div>
+  </footer>
+
+</body>
+</html>
